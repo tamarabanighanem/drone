@@ -1,0 +1,29 @@
+#root {
+  width: 100%;
+}
+.mapboxgl-popup {
+  /* background-color: #111111 !important; */
+  color: #111111 !important;
+}
+.mapboxgl-popup-content {
+  background-color: #111111 !important;
+  width: 214px;
+  height: 92px;
+  border-radius: 10px !important;
+  color: white;
+  /* display: flex; */
+}
+
+.mapboxgl-popup-content button {
+  display: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@import "tailwindcss";
